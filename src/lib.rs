@@ -35,6 +35,9 @@ pub use crate::serde::{
 /// Default trait imports;
 pub mod prelude;
 
+/// Bounded, resumable, chunk-at-a-time auditing of JSON string records.
+pub mod stream;
+
 mod charutils;
 #[macro_use]
 mod macros;
